@@ -1,0 +1,141 @@
+{
+  "protocol": "Strict Speaker-Disjoint LOSO (Train: 01-16, Val: 17-20, Test: 21-24)",
+  "checkpoint_epoch": 7,
+  "checkpoint_val_acc": 53.33,
+  "total_test_samples": 960,
+  "accuracy": 57.81,
+  "macro_f1": 55.63,
+  "weighted_f1": 56.82,
+  "snr_breakdown": [
+    {
+      "snr_db": 999.0,
+      "label": "Clean (inf)",
+      "samples": 240,
+      "accuracy": 58.33,
+      "macro_f1": 55.87,
+      "weighted_f1": 57.24,
+      "consistency_vs_clean": 100.0
+    },
+    {
+      "snr_db": 20.0,
+      "label": "20 dB SNR",
+      "samples": 240,
+      "accuracy": 57.5,
+      "macro_f1": 55.29,
+      "weighted_f1": 56.31,
+      "consistency_vs_clean": 85.42
+    },
+    {
+      "snr_db": 10.0,
+      "label": "10 dB SNR",
+      "samples": 240,
+      "accuracy": 57.08,
+      "macro_f1": 55.34,
+      "weighted_f1": 56.51,
+      "consistency_vs_clean": 78.75
+    },
+    {
+      "snr_db": 0.0,
+      "label": "0 dB SNR",
+      "samples": 240,
+      "accuracy": 58.33,
+      "macro_f1": 55.9,
+      "weighted_f1": 57.06,
+      "consistency_vs_clean": 70.0
+    }
+  ],
+  "noise_type_breakdown": [
+    {
+      "noise_type": "white",
+      "samples": 180,
+      "accuracy": 57.22,
+      "macro_f1": 54.87
+    },
+    {
+      "noise_type": "pink",
+      "samples": 180,
+      "accuracy": 56.11,
+      "macro_f1": 54.09
+    },
+    {
+      "noise_type": "traffic",
+      "samples": 180,
+      "accuracy": 61.67,
+      "macro_f1": 59.82
+    },
+    {
+      "noise_type": "babble",
+      "samples": 180,
+      "accuracy": 55.56,
+      "macro_f1": 52.69
+    }
+  ],
+  "per_class": [
+    {
+      "emotion": "neutral",
+      "precision": 36.76,
+      "recall": 39.06,
+      "f1": 37.88,
+      "support": 64
+    },
+    {
+      "emotion": "calm",
+      "precision": 52.63,
+      "recall": 62.5,
+      "f1": 57.14,
+      "support": 128
+    },
+    {
+      "emotion": "happy",
+      "precision": 50.49,
+      "recall": 40.62,
+      "f1": 45.02,
+      "support": 128
+    },
+    {
+      "emotion": "sad",
+      "precision": 41.51,
+      "recall": 34.38,
+      "f1": 37.61,
+      "support": 128
+    },
+    {
+      "emotion": "angry",
+      "precision": 64.29,
+      "recall": 70.31,
+      "f1": 67.16,
+      "support": 128
+    },
+    {
+      "emotion": "fear",
+      "precision": 79.71,
+      "recall": 42.97,
+      "f1": 55.84,
+      "support": 128
+    },
+    {
+      "emotion": "disgust",
+      "precision": 62.75,
+      "recall": 75.0,
+      "f1": 68.33,
+      "support": 128
+    },
+    {
+      "emotion": "surprise",
+      "precision": 66.86,
+      "recall": 88.28,
+      "f1": 76.09,
+      "support": 128
+    }
+  ],
+  "edge_benchmark": {
+    "parameters": 931976,
+    "fp32_size_mb": 3.57,
+    "fp32_latency_ms": 16.28,
+    "int8_supported": true,
+    "int8_size_mb": 1.63,
+    "int8_latency_ms": 16.94,
+    "int8_accuracy": 58.54
+  },
+  "evaluated_at": "2026-12-13 16:18:31"
+}

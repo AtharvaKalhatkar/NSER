@@ -1,0 +1,34 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large audio dataset & zero-copy mmap caches (exceeds GitHub 100 MB limit)
+# Auto-downloaded & generated via src/setup_dataset.py and src/build_mct_cache.py
+data/raw/
+data/processed/
+data/_tmp_extract/
+data/noise/*.wav
+*.npy
+*.npz
+*.wav
+*.mp3
+*.flac
+*.zip
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/noise/.gitkeep
+
+# Temporary & OS files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.#*
+*.swp

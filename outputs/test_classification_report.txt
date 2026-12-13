@@ -1,0 +1,28 @@
+NOISE-ROBUST SPEECH EMOTION RECOGNITION (SER) - TEST REPORT
+Protocol: Strict Speaker-Disjoint Leave-One-Speaker-Out (LOSO)
+Test Set: Actors 21-24 (960 Multi-Condition Samples)
+================================================================
+Test Accuracy:  57.81%
+Macro F1-Score: 55.63%
+Weighted F1:    56.82%
+
+Per-SNR Condition Breakdown:
+  Clean (inf) : Acc=58.33% | Macro-F1=55.87% | Consistency=100.00%
+  20 dB SNR   : Acc=57.50% | Macro-F1=55.29% | Consistency=85.42%
+  10 dB SNR   : Acc=57.08% | Macro-F1=55.34% | Consistency=78.75%
+  0 dB SNR    : Acc=58.33% | Macro-F1=55.90% | Consistency=70.00%
+
+              precision    recall  f1-score   support
+
+     neutral     0.3676    0.3906    0.3788        64
+        calm     0.5263    0.6250    0.5714       128
+       happy     0.5049    0.4062    0.4502       128
+         sad     0.4151    0.3438    0.3761       128
+       angry     0.6429    0.7031    0.6716       128
+        fear     0.7971    0.4297    0.5584       128
+     disgust     0.6275    0.7500    0.6833       128
+    surprise     0.6686    0.8828    0.7609       128
+
+    accuracy                         0.5781       960
+   macro avg     0.5687    0.5664    0.5563       960
+weighted avg     0.5822    0.5781    0.5682       960
